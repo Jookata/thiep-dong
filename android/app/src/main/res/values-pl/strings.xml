@@ -25,6 +25,22 @@
     <string name="tpl_newyear_desc">Dotknij zegara o północy: pojawią się fajerwerki i życzenia noworoczne.</string>
     <string name="tpl_korea_title">Śnieżne święta w Korei</string>
     <string name="tpl_korea_desc">Zawołaj chłopca, dziewczynkę i szczeniaka na zaśnieżone koreańskie podwórko.</string>
+    <string name="tpl_bocau_title">Gołąb z listem</string>
+    <string name="tpl_bocau_desc">Gołąb przynosi kartkę: otwórz prezent i posłuchaj życzeń noworocznych.</string>
+    <string name="tpl_phongbi_title">Koperta pełna kwiatów</string>
+    <string name="tpl_phongbi_desc">Otwórz kopertę: kartka wysuwa się, a kwiaty rozkwitają razem z życzeniami.</string>
+    <string name="tpl_bocausn_title">Urodzinowy gołąb</string>
+    <string name="tpl_bocausn_desc">Gołąb przynosi kopertę: otwórz kartkę, dotknij świeczki, wybuchnie konfetti, a kwiaty ozdobią życzenia.</string>
+    <string name="tpl_tranhve_title">Obraz noworoczny</string>
+    <string name="tpl_tranhve_desc">Maluj palcem po białym płótnie: pojawia się obraz, wylatuje z konfetti i noworocznymi życzeniami.</string>
+    <string name="tpl_tranhnoel_title">Obraz świąteczny</string>
+    <string name="tpl_tranhnoel_desc">Maluj palcem po białym płótnie: pojawia się świąteczny obraz, wylatuje z konfetti i życzeniami bożonarodzeniowymi.</string>
+    <string name="tpl_voithai_title">Tajski słoń noworoczny</string>
+    <string name="tpl_voithai_desc">Tajski słoń biega z kartką: otwórz ją, a nad rzeką rozbłysną fajerwerki z noworocznymi życzeniami.</string>
+    <string name="tpl_tetviet_title">Wietnamska kartka Tết</string>
+    <string name="tpl_tetviet_desc">Czerwono-złota okładka z imieniem adresata, przewrócenie strony, a potem fajerwerki pod życzeniami.</string>
+    <string name="tpl_bongbay_title">Urodzinowe balony</string>
+    <string name="tpl_bongbay_desc">Otwórz kartkę: konfetti, kolorowe balony unoszą się, a kwiaty rozkwitają razem z życzeniami.</string>
     <string name="btn_use">Użyj tej kartki</string>
     <string name="create_title">Stwórz kartkę</string>
     <string name="hint_to">Imię odbiorcy</string>
@@ -36,4 +52,12 @@
     <string name="btn_copy">Kopiuj link</string>
     <string name="copied">Skopiowano link</string>
     <string name="share_chooser">Wyślij kartkę przez</string>
+    <string name="btn_menu">Wybierz inną kartkę</string>
+    <string name="terms_title">Regulamin i prywatność</string>
+    <string name="terms_msg">Przeczytaj Regulamin i Politykę prywatności WinkCard. Aplikacja wyświetla reklamy Google AdMob. Jeśli jesteś w Europejskim Obszarze Gospodarczym (EOG), Wielkiej Brytanii lub Szwajcarii, zostaniesz zapytany o wybory dotyczące reklam zgodnie z przepisami UE.</string>
+    <string name="terms_link_terms">Regulamin</string>
+    <string name="terms_link_privacy">Polityka prywatności</string>
+    <string name="terms_accept">Zgadzam się i kontynuuję</string>
+    <string name="terms_exit">Wyjdź</string>
+    <string name="privacy_options">Opcje reklam i prywatności</string>
 </resources>

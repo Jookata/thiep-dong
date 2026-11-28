@@ -25,6 +25,22 @@
     <string name="tpl_newyear_desc">Tocca l’orologio a mezzanotte: fuochi d’artificio e auguri di buon anno.</string>
     <string name="tpl_korea_title">Natale nevoso in Corea</string>
     <string name="tpl_korea_desc">Chiama il bambino, la bambina e il cagnolino in un cortile coreano innevato.</string>
+    <string name="tpl_bocau_title">La colomba messaggera</string>
+    <string name="tpl_bocau_desc">Una colomba porta il biglietto: apri il regalo e ascolta gli auguri di buon anno.</string>
+    <string name="tpl_phongbi_title">Busta in fiore</string>
+    <string name="tpl_phongbi_desc">Apri la busta: il biglietto sale e i fiori sbocciano con gli auguri.</string>
+    <string name="tpl_bocausn_title">Colomba di compleanno</string>
+    <string name="tpl_bocausn_desc">Una colomba porta una busta: apri il biglietto, tocca la candelina, scoppiano i coriandoli e i fiori incorniciano gli auguri.</string>
+    <string name="tpl_tranhve_title">Dipinto di Capodanno</string>
+    <string name="tpl_tranhve_desc">Dipingi con il dito sulla tela bianca: appare un quadro che vola fuori con i coriandoli e gli auguri di buon anno.</string>
+    <string name="tpl_tranhnoel_title">Dipinto di Natale</string>
+    <string name="tpl_tranhnoel_desc">Dipingi con il dito sulla tela bianca: appare un quadro natalizio che vola fuori con i coriandoli e gli auguri di Natale.</string>
+    <string name="tpl_voithai_title">Elefante thailandese di Capodanno</string>
+    <string name="tpl_voithai_desc">Un elefante thailandese corre con il biglietto: aprilo e i fuochi d’artificio sbocciano sul fiume con gli auguri.</string>
+    <string name="tpl_tetviet_title">Biglietto del Tết vietnamita</string>
+    <string name="tpl_tetviet_desc">Copertina rosso e oro con il nome del destinatario, si gira pagina e i fuochi d’artificio sbocciano sotto gli auguri.</string>
+    <string name="tpl_bongbay_title">Palloncini di compleanno</string>
+    <string name="tpl_bongbay_desc">Apri il biglietto: coriandoli, palloncini colorati che salgono e fiori che sbocciano con gli auguri.</string>
     <string name="btn_use">Usa questo biglietto</string>
     <string name="create_title">Crea il tuo biglietto</string>
     <string name="hint_to">Nome del destinatario</string>
@@ -36,4 +52,12 @@
     <string name="btn_copy">Copia il link</string>
     <string name="copied">Link copiato</string>
     <string name="share_chooser">Invia il biglietto tramite</string>
+    <string name="btn_menu">Scegli un altro biglietto</string>
+    <string name="terms_title">Termini e privacy</string>
+    <string name="terms_msg">Leggi i Termini di utilizzo e l’Informativa sulla privacy di WinkCard. L’app mostra annunci Google AdMob. Se ti trovi nello Spazio economico europeo (SEE), nel Regno Unito o in Svizzera, ti verranno chieste le tue scelte sugli annunci come previsto dalle norme UE.</string>
+    <string name="terms_link_terms">Termini di utilizzo</string>
+    <string name="terms_link_privacy">Informativa sulla privacy</string>
+    <string name="terms_accept">Accetta e continua</string>
+    <string name="terms_exit">Esci</string>
+    <string name="privacy_options">Opzioni annunci e privacy</string>
 </resources>

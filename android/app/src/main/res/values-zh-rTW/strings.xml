@@ -25,6 +25,22 @@
     <string name="tpl_newyear_desc">點一下零點的時鐘，煙火綻放，新年祝福隨之出現。</string>
     <string name="tpl_korea_title">韓國雪夜聖誕</string>
     <string name="tpl_korea_desc">把男孩、女孩和小狗叫到韓國的雪地庭院裡，迎來祝福。</string>
+    <string name="tpl_bocau_title">鴿子送信</string>
+    <string name="tpl_bocau_desc">小鴿子銜著賀卡飛來，打開禮物盒，聆聽新年祝福。</string>
+    <string name="tpl_phongbi_title">花開信封</string>
+    <string name="tpl_phongbi_desc">打開信封，賀卡升起，鮮花綻放，生日祝福隨之出現。</string>
+    <string name="tpl_bocausn_title">生日鴿子</string>
+    <string name="tpl_bocausn_desc">小鴿子銜來信封，打開賀卡，點一點蠟燭，彩紙綻放，鮮花環繞祝福。</string>
+    <string name="tpl_tranhve_title">新年畫作</string>
+    <string name="tpl_tranhve_desc">用手指在白色畫布上塗一塗，畫作浮現，伴著彩紙飛出，送上新年祝福。</string>
+    <string name="tpl_tranhnoel_title">聖誕畫作</string>
+    <string name="tpl_tranhnoel_desc">用手指在白色畫布上塗一塗，聖誕畫作浮現，伴著彩紙飛出，送上聖誕祝福。</string>
+    <string name="tpl_voithai_title">泰國大象新年賀卡</string>
+    <string name="tpl_voithai_desc">泰國大象拉著賀卡奔跑，打開賀卡，河面上煙火綻放，送上新年祝福。</string>
+    <string name="tpl_tetviet_title">越南春節賀卡</string>
+    <string name="tpl_tetviet_desc">寫著收件人姓名的紅金封面翻開後，春節祝福下方煙火綻放。</string>
+    <string name="tpl_bongbay_title">生日氣球</string>
+    <string name="tpl_bongbay_desc">打開賀卡，彩紙飛揚，彩色氣球升起，鮮花綻放，送上生日祝福。</string>
     <string name="btn_use">使用此賀卡</string>
     <string name="create_title">製作賀卡</string>
     <string name="hint_to">收件人姓名</string>
@@ -36,4 +52,12 @@
     <string name="btn_copy">複製連結</string>
     <string name="copied">連結已複製</string>
     <string name="share_chooser">透過以下方式傳送賀卡</string>
+    <string name="btn_menu">選擇其他賀卡</string>
+    <string name="terms_title">條款與隱私</string>
+    <string name="terms_msg">請閱讀 WinkCard 的使用條款與隱私權政策。本應用程式會顯示 Google AdMob 廣告。如果您位於歐洲經濟區（EEA）、英國或瑞士，我們會依歐盟規定詢問您的廣告選擇。</string>
+    <string name="terms_link_terms">使用條款</string>
+    <string name="terms_link_privacy">隱私權政策</string>
+    <string name="terms_accept">同意並繼續</string>
+    <string name="terms_exit">結束</string>
+    <string name="privacy_options">廣告與隱私選項</string>
 </resources>

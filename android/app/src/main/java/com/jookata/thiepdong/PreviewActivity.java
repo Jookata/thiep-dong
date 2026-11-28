@@ -35,7 +35,11 @@ public class PreviewActivity extends AppCompatActivity {
         SystemBars.pad(findViewById(R.id.root));
 
         adView = findViewById(R.id.adView);
-        adView.loadAd(new AdRequest.Builder().build());
+        if (AdsHelper.canRequestAds(this)) {
+            adView.loadAd(new AdRequest.Builder().build());
+        } else {
+            adView.setVisibility(android.view.View.GONE);
+        }
 
         web = findViewById(R.id.web);
         web.setBackgroundColor(Color.parseColor("#04070D"));

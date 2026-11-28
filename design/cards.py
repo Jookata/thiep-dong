@@ -13,4 +13,12 @@ CARDS=[
  ('birthday','birthday'),
  ('nen','birthday'),
  ('newyear','newyear'),
+ ('bocau','newyear'),
+ ('phongbi','birthday'),
+ ('bocausn','birthday'),
+ ('tranhve','newyear'),
+ ('tranhnoel','xmas'),
+ ('voithai','newyear'),
+ ('tetviet','newyear'),
+ ('bongbay','birthday'),
 ]

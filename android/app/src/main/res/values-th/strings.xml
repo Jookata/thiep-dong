@@ -25,6 +25,22 @@
     <string name="tpl_newyear_desc">แตะนาฬิกาตอนเที่ยงคืน พลุจะขึ้นพร้อมคำอวยพรปีใหม่</string>
     <string name="tpl_korea_title">คริสต์มาสหิมะเกาหลี</string>
     <string name="tpl_korea_desc">เรียกเด็กชาย เด็กหญิง และลูกสุนัขมาที่ลานหิมะแบบเกาหลี</string>
+    <string name="tpl_bocau_title">นกพิราบส่งการ์ด</string>
+    <string name="tpl_bocau_desc">นกพิราบคาบการ์ดบินมา เปิดกล่องของขวัญเพื่อฟังคำอวยพรปีใหม่</string>
+    <string name="tpl_phongbi_title">ซองจดหมายดอกไม้บาน</string>
+    <string name="tpl_phongbi_desc">เปิดซองจดหมาย การ์ดจะค่อย ๆ ยกขึ้นและดอกไม้บานพร้อมคำอวยพรวันเกิด</string>
+    <string name="tpl_bocausn_title">นกพิราบวันเกิด</string>
+    <string name="tpl_bocausn_desc">นกพิราบคาบซองจดหมายมา เปิดการ์ด แตะเทียน กระดาษสีจะพุ่งออกมา แล้วดอกไม้ล้อมคำอวยพร</string>
+    <string name="tpl_tranhve_title">วาดภาพปีใหม่</string>
+    <string name="tpl_tranhve_desc">ใช้นิ้ววาดบนผ้าใบสีขาว ภาพจะปรากฏและลอยออกมาพร้อมกระดาษสีและคำอวยพรปีใหม่</string>
+    <string name="tpl_tranhnoel_title">วาดภาพคริสต์มาส</string>
+    <string name="tpl_tranhnoel_desc">ใช้นิ้ววาดบนผ้าใบสีขาว ภาพคริสต์มาสจะปรากฏและลอยออกมาพร้อมกระดาษสีและคำอวยพร</string>
+    <string name="tpl_voithai_title">ช้างไทยอวยพรปีใหม่</string>
+    <string name="tpl_voithai_desc">ช้างไทยวิ่งพาการ์ดมา เปิดการ์ดแล้วดอกไม้ไฟจะบานเหนือแม่น้ำพร้อมคำอวยพรปีใหม่</string>
+    <string name="tpl_tetviet_title">การ์ดเทศกาลเต๊ตเวียดนาม</string>
+    <string name="tpl_tetviet_desc">ปกสีแดงทองมีชื่อผู้รับ พลิกไปหน้าในแล้วพลุจะบานใต้คำอวยพร</string>
+    <string name="tpl_bongbay_title">ลูกโป่งวันเกิด</string>
+    <string name="tpl_bongbay_desc">เปิดการ์ด กระดาษสีระเบิด ลูกโป่งหลากสีลอยขึ้นและดอกไม้บานพร้อมคำอวยพรวันเกิด</string>
     <string name="btn_use">ใช้การ์ดนี้</string>
     <string name="create_title">สร้างการ์ดของคุณ</string>
     <string name="hint_to">ชื่อผู้รับ</string>
@@ -36,4 +52,12 @@
     <string name="btn_copy">คัดลอกลิงก์</string>
     <string name="copied">คัดลอกลิงก์แล้ว</string>
     <string name="share_chooser">ส่งการ์ดผ่าน</string>
+    <string name="btn_menu">เลือกการ์ดอื่น</string>
+    <string name="terms_title">ข้อกำหนดและความเป็นส่วนตัว</string>
+    <string name="terms_msg">โปรดอ่านข้อกำหนดการใช้งานและนโยบายความเป็นส่วนตัวของ WinkCard แอปนี้แสดงโฆษณา Google AdMob หากคุณอยู่ในเขตเศรษฐกิจยุโรป (EEA) สหราชอาณาจักร หรือสวิตเซอร์แลนด์ ระบบจะสอบถามตัวเลือกโฆษณาของคุณตามกฎของสหภาพยุโรป</string>
+    <string name="terms_link_terms">ข้อกำหนดการใช้งาน</string>
+    <string name="terms_link_privacy">นโยบายความเป็นส่วนตัว</string>
+    <string name="terms_accept">ยอมรับและดำเนินการต่อ</string>
+    <string name="terms_exit">ออก</string>
+    <string name="privacy_options">ตัวเลือกโฆษณาและความเป็นส่วนตัว</string>
 </resources>

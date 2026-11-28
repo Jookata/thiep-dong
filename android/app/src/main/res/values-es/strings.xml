@@ -25,6 +25,22 @@
     <string name="tpl_newyear_desc">Toca el reloj a medianoche: fuegos artificiales y tus deseos de Año Nuevo.</string>
     <string name="tpl_korea_title">Navidad nevada en Corea</string>
     <string name="tpl_korea_desc">Llama al niño, a la niña y al cachorro a un patio coreano bajo la nieve.</string>
+    <string name="tpl_bocau_title">Paloma mensajera</string>
+    <string name="tpl_bocau_desc">Una paloma trae tu tarjeta: abre el regalo y escucha tus deseos de Año Nuevo.</string>
+    <string name="tpl_phongbi_title">Sobre en flor</string>
+    <string name="tpl_phongbi_desc">Abre el sobre: la tarjeta sube y las flores se abren con tus deseos.</string>
+    <string name="tpl_bocausn_title">Paloma de cumpleaños</string>
+    <string name="tpl_bocausn_desc">Una paloma trae un sobre: abre la tarjeta, toca la vela, estalla el confeti y las flores enmarcan tus deseos.</string>
+    <string name="tpl_tranhve_title">Cuadro de Año Nuevo</string>
+    <string name="tpl_tranhve_desc">Pinta con el dedo en el lienzo en blanco: aparece un cuadro que sale volando con confeti y tus deseos de Año Nuevo.</string>
+    <string name="tpl_tranhnoel_title">Cuadro de Navidad</string>
+    <string name="tpl_tranhnoel_desc">Pinta con el dedo en el lienzo en blanco: aparece un cuadro navideño que sale volando con confeti y tus deseos de Navidad.</string>
+    <string name="tpl_voithai_title">Elefante tailandés de Año Nuevo</string>
+    <string name="tpl_voithai_desc">Un elefante tailandés corre con tu tarjeta: ábrela y los fuegos artificiales florecen sobre el río con tus deseos.</string>
+    <string name="tpl_tetviet_title">Tarjeta del Tết vietnamita</string>
+    <string name="tpl_tetviet_desc">Portada roja y dorada con el nombre del destinatario, se pasa la página y los fuegos artificiales estallan bajo los deseos.</string>
+    <string name="tpl_bongbay_title">Globos de cumpleaños</string>
+    <string name="tpl_bongbay_desc">Abre la tarjeta: confeti, globos de colores que suben y flores que se abren con tus deseos.</string>
     <string name="btn_use">Usar esta tarjeta</string>
     <string name="create_title">Crea tu tarjeta</string>
     <string name="hint_to">Nombre del destinatario</string>
@@ -36,4 +52,12 @@
     <string name="btn_copy">Copiar enlace</string>
     <string name="copied">Enlace copiado</string>
     <string name="share_chooser">Enviar tarjeta por</string>
+    <string name="btn_menu">Elegir otra tarjeta</string>
+    <string name="terms_title">Términos y privacidad</string>
+    <string name="terms_msg">Lee los Términos de uso y la Política de privacidad de WinkCard. La aplicación muestra anuncios de Google AdMob. Si estás en el Espacio Económico Europeo (EEE), el Reino Unido o Suiza, se te preguntarán tus opciones de anuncios según la normativa de la UE.</string>
+    <string name="terms_link_terms">Términos de uso</string>
+    <string name="terms_link_privacy">Política de privacidad</string>
+    <string name="terms_accept">Aceptar y continuar</string>
+    <string name="terms_exit">Salir</string>
+    <string name="privacy_options">Opciones de anuncios y privacidad</string>
 </resources>

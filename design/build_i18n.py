@@ -11,18 +11,36 @@ from i18n_src_f import *
 from i18n_src_g import *
 from i18n_src_h import *
 from i18n_src_i import NEWYEAR,YK2,TPL_NEWYEAR
-from i18n_src_j import KOREA,KK,TPL_KOREA
+from i18n_src_j import KOREA,KK,TPL_KOREA,BOCAU,BK2,TPL_BOCAU
+from i18n_src_k import PHONGBI,PK,TPL_PHONGBI
+from i18n_src_l import BOCAUSN,SK2,TPL_BOCAUSN
+from i18n_src_m import TRANHVE,TK,TPL_TRANHVE
+from i18n_src_n import TRANHNOEL,TK2,TPL_TRANHNOEL
+from i18n_src_o import VOITHAI,VK,TPL_VOITHAI
+from i18n_src_p import TETVIET,TV,TPL_TETVIET
+from i18n_src_q import BONGBAY,BV,TPL_BONGBAY
+from i18n_src_r import AK2,APP2
 from i18n_src_tpl import TPL
 TPL['yuki']=TPL_YUKI
 TPL['nen']=TPL_NEN
 TPL['newyear']=TPL_NEWYEAR
 TPL['korea']=TPL_KOREA
+TPL['bocau']=TPL_BOCAU
+TPL['phongbi']=TPL_PHONGBI
+TPL['bocausn']=TPL_BOCAUSN
+TPL['tranhve']=TPL_TRANHVE
+TPL['tranhnoel']=TPL_TRANHNOEL
+TPL['voithai']=TPL_VOITHAI
+TPL['tetviet']=TPL_TETVIET
+TPL['bongbay']=TPL_BONGBAY
 # chèn tên/mô tả mẫu thiệp (mẫu 3 trở đi) vào chuỗi giao diện app, ngay sau các tpl_* có sẵn
 for _id,_tx in TPL.items():
     _j=max(i for i,k in enumerate(AK) if k.startswith('tpl_'))+1
     AK.insert(_j,'tpl_%s_title'%_id);AK.insert(_j+1,'tpl_%s_desc'%_id)
     for L in LANGS:
         APP[L].insert(_j,_tx[L][0]);APP[L].insert(_j+1,_tx[L][1])
+AK.extend(AK2)
+for _L in LANGS: APP[_L].extend(APP2[_L])
 D=os.path.join(os.path.dirname(__file__),'..','docs')
 for L in LANGS:
     assert len(COMMON[L])==len(CK),(L,'common')
@@ -35,6 +53,14 @@ for L in LANGS:
     assert len(NEN[L])==len(EK),(L,'nen',len(NEN[L]))
     assert len(NEWYEAR[L])==len(YK2),(L,'newyear',len(NEWYEAR[L]))
     assert len(KOREA[L])==len(KK),(L,'korea',len(KOREA[L]))
+    assert len(BOCAU[L])==len(BK2),(L,'bocau',len(BOCAU[L]))
+    assert len(PHONGBI[L])==len(PK),(L,'phongbi',len(PHONGBI[L]))
+    assert len(BOCAUSN[L])==len(SK2),(L,'bocausn',len(BOCAUSN[L]))
+    assert len(TRANHVE[L])==len(TK),(L,'tranhve',len(TRANHVE[L]))
+    assert len(TRANHNOEL[L])==len(TK2),(L,'tranhnoel',len(TRANHNOEL[L]))
+    assert len(VOITHAI[L])==len(VK),(L,'voithai',len(VOITHAI[L]))
+    assert len(TETVIET[L])==len(TV),(L,'tetviet',len(TETVIET[L]))
+    assert len(BONGBAY[L])==len(BV),(L,'bongbay',len(BONGBAY[L]))
 def dump(o):return json.dumps(o,ensure_ascii=False,separators=(',',':'))
 common={L:dict(zip(CK,COMMON[L])) for L in LANGS}
 shared="""/* WinkCard: dùng chung cho mọi mẫu thiệp. FILE SINH TỰ ĐỘNG từ design/build_i18n.py, đừng sửa tay. */
@@ -63,7 +89,7 @@ build:function(TX){var T={};for(var i=0;i<this.LANGS.size;i++){}
 """%(dump(LANGS),dump(NATIVE),dump(common))
 shared=shared.replace("for(var i=0;i<this.LANGS.size;i++){}\n","")
 open(os.path.join(D,'i18n.js'),'w',encoding='utf-8').write(shared)
-for name,keys,data in (('noel',NK,NOEL),('santa',SK,SANTA),('catch',DK,CATCH),('flappy',FK,FLAPPY),('birthday',BK,BDAY),('yuki',YK,YUKI),('nen',EK,NEN),('newyear',YK2,NEWYEAR),('korea',KK,KOREA)):
+for name,keys,data in (('noel',NK,NOEL),('santa',SK,SANTA),('catch',DK,CATCH),('flappy',FK,FLAPPY),('birthday',BK,BDAY),('yuki',YK,YUKI),('nen',EK,NEN),('newyear',YK2,NEWYEAR),('korea',KK,KOREA),('bocau',BK2,BOCAU),('phongbi',PK,PHONGBI),('bocausn',SK2,BOCAUSN),('tranhve',TK,TRANHVE),('tranhnoel',TK2,TRANHNOEL),('voithai',VK,VOITHAI),('tetviet',TV,TETVIET),('bongbay',BV,BONGBAY)):
     tx={L:dict(zip(keys,data[L])) for L in LANGS}
     open(os.path.join(D,name,'texts.js'),'w',encoding='utf-8').write('/* FILE SINH TỰ ĐỘNG từ design/build_i18n.py */\nvar TX='+dump(tx)+';\n')
 print('ok')

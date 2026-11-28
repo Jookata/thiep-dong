@@ -25,6 +25,22 @@
     <string name="tpl_newyear_desc">Kosketa kelloa keskiyöllä: ilotulitus ja uudenvuoden toivotukset ilmestyvät.</string>
     <string name="tpl_korea_title">Korealainen lumijoulu</string>
     <string name="tpl_korea_desc">Kutsu poika, tyttö ja pentu lumiselle korealaiselle pihalle.</string>
+    <string name="tpl_bocau_title">Kyyhkyspostia</string>
+    <string name="tpl_bocau_desc">Kyyhky tuo korttisi: avaa lahja ja kuule uudenvuoden toivotukset.</string>
+    <string name="tpl_phongbi_title">Kukkiva kirjekuori</string>
+    <string name="tpl_phongbi_desc">Avaa kirjekuori: kortti nousee ja kukat puhkeavat kukkaan toivotusten kanssa.</string>
+    <string name="tpl_bocausn_title">Syntymäpäiväkyyhky</string>
+    <string name="tpl_bocausn_desc">Kyyhky tuo kirjekuoren: avaa kortti, kosketa kynttilää, konfetti räjähtää ja kukat kehystävät toivotukset.</string>
+    <string name="tpl_tranhve_title">Uudenvuoden maalaus</string>
+    <string name="tpl_tranhve_desc">Maalaa sormella tyhjälle kankaalle: maalaus ilmestyy ja lentää esiin konfettien ja uudenvuoden toivotusten kanssa.</string>
+    <string name="tpl_tranhnoel_title">Joulumaalaus</string>
+    <string name="tpl_tranhnoel_desc">Maalaa sormella tyhjälle kankaalle: jouluinen maalaus ilmestyy ja lentää esiin konfettien ja joulutoivotusten kanssa.</string>
+    <string name="tpl_voithai_title">Thaimaalainen uudenvuoden norsu</string>
+    <string name="tpl_voithai_desc">Thaimaalainen norsu juoksee korttisi kanssa: avaa se ja ilotulitus puhkeaa joen ylle toivotusten kera.</string>
+    <string name="tpl_tetviet_title">Vietnamilainen Tết-kortti</string>
+    <string name="tpl_tetviet_desc">Punakultainen kansi vastaanottajan nimellä, sivu käännetään ja ilotulitus syttyy toivotusten alla.</string>
+    <string name="tpl_bongbay_title">Syntymäpäiväilmapallot</string>
+    <string name="tpl_bongbay_desc">Avaa kortti: konfetti, värikkäät ilmapallot nousevat ja kukat puhkeavat kukkaan toivotusten kanssa.</string>
     <string name="btn_use">Käytä tätä korttia</string>
     <string name="create_title">Luo korttisi</string>
     <string name="hint_to">Vastaanottajan nimi</string>
@@ -36,4 +52,12 @@
     <string name="btn_copy">Kopioi linkki</string>
     <string name="copied">Linkki kopioitu</string>
     <string name="share_chooser">Lähetä kortti käyttäen</string>
+    <string name="btn_menu">Valitse toinen kortti</string>
+    <string name="terms_title">Ehdot ja yksityisyys</string>
+    <string name="terms_msg">Lue WinkCardin käyttöehdot ja tietosuojakäytäntö. Sovellus näyttää Google AdMob -mainoksia. Jos olet Euroopan talousalueella (ETA), Isossa-Britanniassa tai Sveitsissä, sinulta kysytään mainosvalinnat EU:n sääntöjen mukaisesti.</string>
+    <string name="terms_link_terms">Käyttöehdot</string>
+    <string name="terms_link_privacy">Tietosuojakäytäntö</string>
+    <string name="terms_accept">Hyväksy ja jatka</string>
+    <string name="terms_exit">Poistu</string>
+    <string name="privacy_options">Mainos- ja yksityisyysasetukset</string>
 </resources>

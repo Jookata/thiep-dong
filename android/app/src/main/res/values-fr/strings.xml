@@ -25,6 +25,22 @@
     <string name="tpl_newyear_desc">Touchez l’horloge à minuit : feux d’artifice et vœux de nouvel an.</string>
     <string name="tpl_korea_title">Noël neigeux en Corée</string>
     <string name="tpl_korea_desc">Appelez le garçon, la fille et le chiot dans une cour coréenne sous la neige.</string>
+    <string name="tpl_bocau_title">La colombe messagère</string>
+    <string name="tpl_bocau_desc">Une colombe apporte votre carte : ouvrez le cadeau pour entendre vos vœux de nouvel an.</string>
+    <string name="tpl_phongbi_title">Enveloppe en fleurs</string>
+    <string name="tpl_phongbi_desc">Ouvrez l’enveloppe : la carte s’élève et les fleurs s’épanouissent avec vos vœux.</string>
+    <string name="tpl_bocausn_title">Colombe d’anniversaire</string>
+    <string name="tpl_bocausn_desc">Une colombe apporte une enveloppe : ouvrez la carte, touchez la bougie, les confettis éclatent et des fleurs encadrent vos vœux.</string>
+    <string name="tpl_tranhve_title">Tableau du Nouvel An</string>
+    <string name="tpl_tranhve_desc">Peignez du doigt sur la toile blanche : un tableau apparaît, s’envole avec des confettis et vos vœux de bonne année.</string>
+    <string name="tpl_tranhnoel_title">Tableau de Noël</string>
+    <string name="tpl_tranhnoel_desc">Peignez du doigt sur la toile blanche : un tableau de Noël apparaît, s’envole avec des confettis et vos vœux de Noël.</string>
+    <string name="tpl_voithai_title">Éléphant thaï du Nouvel An</string>
+    <string name="tpl_voithai_desc">Un éléphant thaï court avec votre carte : ouvrez-la et des feux d’artifice éclatent sur la rivière avec vos vœux.</string>
+    <string name="tpl_tetviet_title">Carte du Têt vietnamien</string>
+    <string name="tpl_tetviet_desc">Une couverture rouge et or au nom du destinataire, une page qui se tourne, puis des feux d’artifice sous les vœux.</string>
+    <string name="tpl_bongbay_title">Ballons d’anniversaire</string>
+    <string name="tpl_bongbay_desc">Ouvrez la carte : confettis, ballons colorés qui s’envolent et fleurs qui s’épanouissent avec vos vœux.</string>
     <string name="btn_use">Utiliser cette carte</string>
     <string name="create_title">Créer votre carte</string>
     <string name="hint_to">Nom du destinataire</string>
@@ -36,4 +52,12 @@
     <string name="btn_copy">Copier le lien</string>
     <string name="copied">Lien copié</string>
     <string name="share_chooser">Envoyer la carte via</string>
+    <string name="btn_menu">Choisir une autre carte</string>
+    <string name="terms_title">Conditions et confidentialité</string>
+    <string name="terms_msg">Veuillez lire les Conditions d’utilisation et la Politique de confidentialité de WinkCard. L’application affiche des annonces Google AdMob. Si vous êtes dans l’Espace économique européen (EEE), au Royaume-Uni ou en Suisse, vos choix publicitaires vous seront demandés conformément aux règles de l’UE.</string>
+    <string name="terms_link_terms">Conditions d’utilisation</string>
+    <string name="terms_link_privacy">Politique de confidentialité</string>
+    <string name="terms_accept">Accepter et continuer</string>
+    <string name="terms_exit">Quitter</string>
+    <string name="privacy_options">Options publicitaires et confidentialité</string>
 </resources>

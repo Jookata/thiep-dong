@@ -25,6 +25,22 @@
     <string name="tpl_newyear_desc">자정의 시계를 터치하면 불꽃놀이와 새해 인사가 나타나요.</string>
     <string name="tpl_korea_title">한국 눈 내리는 크리스마스</string>
     <string name="tpl_korea_desc">소년, 소녀, 강아지를 눈 덮인 한옥 마당으로 불러 보세요.</string>
+    <string name="tpl_bocau_title">비둘기 편지</string>
+    <string name="tpl_bocau_desc">비둘기가 카드를 물고 날아와요. 선물 상자를 열어 새해 인사를 들어 보세요.</string>
+    <string name="tpl_phongbi_title">꽃피는 편지 봉투</string>
+    <string name="tpl_phongbi_desc">봉투를 열면 카드가 올라오고 꽃이 활짝 피며 생일 축하 메시지가 나타나요.</string>
+    <string name="tpl_bocausn_title">생일 비둘기</string>
+    <string name="tpl_bocausn_desc">비둘기가 봉투를 물고 와요. 카드를 열고 촛불을 누르면 색종이가 터지고 꽃이 축하 메시지를 감싸요.</string>
+    <string name="tpl_tranhve_title">새해 그림 그리기</string>
+    <string name="tpl_tranhve_desc">손가락으로 하얀 캔버스에 그리면 그림이 나타나 색종이와 함께 날아오르며 새해 인사를 전해요.</string>
+    <string name="tpl_tranhnoel_title">크리스마스 그림 그리기</string>
+    <string name="tpl_tranhnoel_desc">손가락으로 하얀 캔버스에 그리면 크리스마스 그림이 나타나 색종이와 함께 날아오르며 인사를 전해요.</string>
+    <string name="tpl_voithai_title">태국 코끼리 새해 인사</string>
+    <string name="tpl_voithai_desc">태국 코끼리가 카드를 끌고 달려요. 카드를 열면 강 위에 불꽃놀이가 피어나며 새해 인사를 전해요.</string>
+    <string name="tpl_tetviet_title">베트남 설날 카드</string>
+    <string name="tpl_tetviet_desc">받는 분 이름이 적힌 붉은 표지가 열리고, 새해 인사 아래로 불꽃놀이가 펼쳐져요.</string>
+    <string name="tpl_bongbay_title">생일 풍선</string>
+    <string name="tpl_bongbay_desc">카드를 열면 색종이가 터지고 알록달록 풍선이 떠오르며 꽃이 피어나요.</string>
     <string name="btn_use">이 카드 사용</string>
     <string name="create_title">카드 만들기</string>
     <string name="hint_to">받는 사람 이름</string>
@@ -36,4 +52,12 @@
     <string name="btn_copy">링크 복사</string>
     <string name="copied">링크가 복사되었습니다</string>
     <string name="share_chooser">카드 보내기</string>
+    <string name="btn_menu">다른 카드 고르기</string>
+    <string name="terms_title">이용약관 및 개인정보</string>
+    <string name="terms_msg">WinkCard 이용약관과 개인정보처리방침을 읽어 주세요. 이 앱은 Google AdMob 광고를 표시합니다. 유럽경제지역(EEA), 영국 또는 스위스에 계신 경우 EU 규정에 따라 광고 선택 사항을 묻게 됩니다.</string>
+    <string name="terms_link_terms">이용약관</string>
+    <string name="terms_link_privacy">개인정보처리방침</string>
+    <string name="terms_accept">동의하고 계속</string>
+    <string name="terms_exit">종료</string>
+    <string name="privacy_options">광고 및 개인정보 옵션</string>
 </resources>

@@ -25,6 +25,22 @@
     <string name="tpl_newyear_desc">真夜中の時計にさわると、花火とお祝いのメッセージが現れます。</string>
     <string name="tpl_korea_title">韓国の雪のクリスマス</string>
     <string name="tpl_korea_desc">男の子、女の子、子犬を雪の韓国の庭に呼んでみましょう。</string>
+    <string name="tpl_bocau_title">ハトの手紙</string>
+    <string name="tpl_bocau_desc">カードをくわえたハトが飛んできます。プレゼントを開けて新年のお祝いを聞こう。</string>
+    <string name="tpl_phongbi_title">花咲く封筒</string>
+    <string name="tpl_phongbi_desc">封筒を開けるとカードが上がり、花が咲いてお祝いのメッセージが現れます。</string>
+    <string name="tpl_bocausn_title">バースデーのハト</string>
+    <string name="tpl_bocausn_desc">ハトが封筒を運んできます。カードを開いてキャンドルをタッチすると紙吹雪が舞い、花がお祝いを囲みます。</string>
+    <string name="tpl_tranhve_title">新年のお絵かき</string>
+    <string name="tpl_tranhve_desc">指で白いキャンバスに描くと絵が現れ、紙吹雪と新年のメッセージと一緒に飛び出します。</string>
+    <string name="tpl_tranhnoel_title">クリスマスのお絵かき</string>
+    <string name="tpl_tranhnoel_desc">指で白いキャンバスに描くとクリスマスの絵が現れ、紙吹雪とメッセージと一緒に飛び出します。</string>
+    <string name="tpl_voithai_title">タイのゾウの新年カード</string>
+    <string name="tpl_voithai_desc">タイのゾウがカードを運んで走ります。開くと川の上に花火が咲き、新年のメッセージが届きます。</string>
+    <string name="tpl_tetviet_title">ベトナムのテト・カード</string>
+    <string name="tpl_tetviet_desc">宛名入りの赤と金の表紙をめくると、新年の言葉の下で花火が咲きます。</string>
+    <string name="tpl_bongbay_title">バースデーバルーン</string>
+    <string name="tpl_bongbay_desc">カードを開くと紙吹雪が舞い、カラフルな風船が昇り、花が咲いてお祝いのメッセージが現れます。</string>
     <string name="btn_use">このカードを使う</string>
     <string name="create_title">カードを作成</string>
     <string name="hint_to">受取人の名前</string>
@@ -36,4 +52,12 @@
     <string name="btn_copy">リンクをコピー</string>
     <string name="copied">リンクをコピーしました</string>
     <string name="share_chooser">カードの送信先</string>
+    <string name="btn_menu">ほかのカードを選ぶ</string>
+    <string name="terms_title">利用規約とプライバシー</string>
+    <string name="terms_msg">WinkCardの利用規約とプライバシーポリシーをご確認ください。このアプリはGoogle AdMobの広告を表示します。欧州経済領域（EEA）、英国、スイスにお住まいの場合は、EUの規則に従って広告の選択をお尋ねします。</string>
+    <string name="terms_link_terms">利用規約</string>
+    <string name="terms_link_privacy">プライバシーポリシー</string>
+    <string name="terms_accept">同意して続ける</string>
+    <string name="terms_exit">終了</string>
+    <string name="privacy_options">広告とプライバシーの設定</string>
 </resources>

@@ -30,9 +30,19 @@ public class MainActivity extends AppCompatActivity {
         setContentView(R.layout.activity_main);
         SystemBars.pad(findViewById(R.id.root));
 
-        MobileAds.initialize(this, status -> { });
         AdView adView = findViewById(R.id.adView);
-        adView.loadAd(new AdRequest.Builder().build());
+        if (AdsHelper.canRequestAds(this)) {
+            MobileAds.initialize(this, status -> { });
+            adView.loadAd(new AdRequest.Builder().build());
+        } else {
+            adView.setVisibility(View.GONE);
+        }
+        // Quy định EU: ở EEA/Anh/Thụy Sĩ phải có chỗ để đổi lại lựa chọn quảng cáo
+        TextView privacy = findViewById(R.id.privacyOptions);
+        if (AdsHelper.privacyOptionsRequired(this)) {
+            privacy.setVisibility(View.VISIBLE);
+            privacy.setOnClickListener(v -> AdsHelper.showPrivacyOptions(this));
+        }
 
         RecyclerView list = findViewById(R.id.list);
         list.setLayoutManager(new LinearLayoutManager(this));

@@ -7,6 +7,10 @@ final class Config {
     /** Bản nhúng trong app, dùng cho "Xem thử". */
     static final String ASSET_BASE = "file:///android_asset/";
 
+    /** Điều khoản sử dụng và chính sách quyền riêng tư (GitHub Pages). */
+    static final String TERMS_URL = WEB_BASE + "terms/";
+    static final String PRIVACY_URL = WEB_BASE + "privacy/";
+
     static final int MAX_NAME = 30;
     static final int MAX_MSG = 160;
 

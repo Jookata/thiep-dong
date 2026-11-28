@@ -25,6 +25,22 @@
     <string name="tpl_newyear_desc">点一下零点的时钟，烟花绽放，新年祝福随之出现。</string>
     <string name="tpl_korea_title">韩国雪夜圣诞</string>
     <string name="tpl_korea_desc">把男孩、女孩和小狗叫到韩国的雪地庭院里，迎来祝福。</string>
+    <string name="tpl_bocau_title">鸽子送信</string>
+    <string name="tpl_bocau_desc">小鸽子衔着贺卡飞来，打开礼物盒，聆听新年祝福。</string>
+    <string name="tpl_phongbi_title">花开信封</string>
+    <string name="tpl_phongbi_desc">打开信封，贺卡升起，鲜花绽放，生日祝福随之出现。</string>
+    <string name="tpl_bocausn_title">生日鸽子</string>
+    <string name="tpl_bocausn_desc">小鸽子衔来信封，打开贺卡，点一点蜡烛，彩纸绽放，鲜花环绕祝福。</string>
+    <string name="tpl_tranhve_title">新年画作</string>
+    <string name="tpl_tranhve_desc">用手指在白色画布上涂一涂，画作浮现，伴着彩纸飞出，送上新年祝福。</string>
+    <string name="tpl_tranhnoel_title">圣诞画作</string>
+    <string name="tpl_tranhnoel_desc">用手指在白色画布上涂一涂，圣诞画作浮现，伴着彩纸飞出，送上圣诞祝福。</string>
+    <string name="tpl_voithai_title">泰国大象新年贺卡</string>
+    <string name="tpl_voithai_desc">泰国大象拉着贺卡奔跑，打开贺卡，河面上烟花绽放，送上新年祝福。</string>
+    <string name="tpl_tetviet_title">越南春节贺卡</string>
+    <string name="tpl_tetviet_desc">写着收件人姓名的红金封面翻开后，春节祝福下方烟花绽放。</string>
+    <string name="tpl_bongbay_title">生日气球</string>
+    <string name="tpl_bongbay_desc">打开贺卡，彩纸飞扬，彩色气球升起，鲜花绽放，送上生日祝福。</string>
     <string name="btn_use">使用此贺卡</string>
     <string name="create_title">制作贺卡</string>
     <string name="hint_to">收件人姓名</string>
@@ -36,4 +52,12 @@
     <string name="btn_copy">复制链接</string>
     <string name="copied">链接已复制</string>
     <string name="share_chooser">通过以下方式发送贺卡</string>
+    <string name="btn_menu">选择其他贺卡</string>
+    <string name="terms_title">条款与隐私</string>
+    <string name="terms_msg">请阅读 WinkCard 的使用条款和隐私政策。本应用会展示 Google AdMob 广告。如果您位于欧洲经济区（EEA）、英国或瑞士，我们会按照欧盟规定询问您的广告选择。</string>
+    <string name="terms_link_terms">使用条款</string>
+    <string name="terms_link_privacy">隐私政策</string>
+    <string name="terms_accept">同意并继续</string>
+    <string name="terms_exit">退出</string>
+    <string name="privacy_options">广告与隐私选项</string>
 </resources>

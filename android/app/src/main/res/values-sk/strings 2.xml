@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- app_name lấy từ values/strings.xml -->
+    <string name="main_title">Vyberte pohľadnicu</string>
+    <string name="main_sub">Vytvorte animovanú pohľadnicu a pošlite ju cez chat alebo SMS.</string>
+    <string name="cat_xmas">Vianoce</string>
+    <string name="cat_birthday">Narodeniny</string>
+    <string name="cat_newyear">Nový rok</string>
+    <string name="cat_empty">Ďalšie pohľadnice v tejto kategórii pribudnú čoskoro!</string>
+    <string name="tpl_noel_title">Vianočná pohľadnica: Noc v lese</string>
+    <string name="tpl_noel_desc">Príjemca ju sám objavuje: rozsvieti chatku, vypestuje stromček, privíta sneh a dostane blahoželanie so svojím menom.</string>
+    <string name="tpl_santa_title">Vianočná pohľadnica: Santa Claus zaspal</string>
+    <string name="tpl_santa_desc">Zobuďte podnapitého Santa Clausa vedrom vody, nájdite soba, ktorý potiahne sane, naložte darčeky a doručte ich komínom.</string>
+    <string name="tpl_catch_title">Vianočná pohľadnica: Chyť darčeky</string>
+    <string name="tpl_catch_desc">Santa Claus zhadzuje darčeky. Pohybuj ponožkou, chyť 9 a veľký darček sa otvorí s pozdravom pre príjemcu.</string>
+    <string name="tpl_flappy_title">Vianočná pohľadnica: Lietajúce sane</string>
+    <string name="tpl_flappy_desc">Ťukaj, aby sane leteli medzi jedľami a spiacimi sobmi. Po 5 prelete Santa Claus zhodí darček s pozdravom pre príjemcu.</string>
+    <string name="tpl_birthday_title">Narodeninová pohľadnica: Škatuľka prekvapenie</string>
+    <string name="tpl_birthday_desc">Vyber správnu škatuľku, nájdi tortu, zapichni sviečku, zapáľ ju a sfúkni. Zobrazí sa narodeninová pohľadnica s piesňou na želanie.</string>
+    <string name="tpl_yuki_title">Snežné Vianoce v Japonsku</string>
+    <string name="tpl_yuki_desc">Otoč stranu: pokojná zasnežená japonská scéna a tvoje priania.</string>
+    <string name="tpl_nen_title">Narodeninová sviečka</string>
+    <string name="tpl_nen_desc">Sfúkni horiacu sviečku a uvidíš priania a počuješ narodeninovú pieseň.</string>
+    <string name="tpl_newyear_title">Silvestrovská polnoc</string>
+    <string name="tpl_newyear_desc">Dotkni sa hodín o polnoci: objavia sa ohňostroj a novoročné priania.</string>
+    <string name="tpl_korea_title">Snežné Vianoce v Kórei</string>
+    <string name="tpl_korea_desc">Zavolaj chlapca, dievčatko a šteniatko na zasnežený kórejský dvor.</string>
+    <string name="btn_use">Použiť túto pohľadnicu</string>
+    <string name="create_title">Vytvorte pohľadnicu</string>
+    <string name="hint_to">Meno príjemcu</string>
+    <string name="hint_from">Vaše meno (odosielateľ)</string>
+    <string name="hint_msg">Osobná správa (voliteľné)</string>
+    <string name="lang_label">Jazyk pohľadnice</string>
+    <string name="btn_preview">Ukážka</string>
+    <string name="btn_share">Zdieľať pohľadnicu</string>
+    <string name="btn_copy">Kopírovať odkaz</string>
+    <string name="copied">Odkaz skopírovaný</string>
+    <string name="share_chooser">Odoslať pohľadnicu cez</string>
+</resources>

@@ -51,12 +51,20 @@ public class CreateActivity extends AppCompatActivity {
         // Mặc định theo ngôn ngữ của máy
         spLang.setSelection(Lang.defaultIndex(Locale.getDefault()));
 
+        // Nút ra menu chọn thiệp
+        android.widget.Button btnMenu = findViewById(R.id.btn_menu);
+        btnMenu.setText("\u2190  " + getString(R.string.btn_menu));
+        btnMenu.setOnClickListener(v -> finish());
         findViewById(R.id.btn_preview).setOnClickListener(v -> preview());
         findViewById(R.id.btn_share).setOnClickListener(v -> share());
         findViewById(R.id.btn_copy).setOnClickListener(v -> copy());
 
         AdView adView = findViewById(R.id.adView);
-        adView.loadAd(new AdRequest.Builder().build());
+        if (AdsHelper.canRequestAds(this)) {
+            adView.loadAd(new AdRequest.Builder().build());
+        } else {
+            adView.setVisibility(android.view.View.GONE);
+        }
     }
 
     private String text(EditText e, int max) {

@@ -32,3 +32,8 @@ WinkCard lets you create interactive e-cards in the spirit of the old Flash gree
 - Đối tượng: không dành cho trẻ em (13+ hoặc 18+ tùy anh chọn)
 - Phân loại nội dung: điền bảng câu hỏi (thiệp chúc mừng, không bạo lực)
 - Hình: `store/icon-512.png`, `store/feature-graphic-1024x500.png`. Ảnh chụp màn hình điện thoại: chụp trực tiếp từ app đang chạy (Play yêu cầu ảnh thật của app).
+
+## Phát hành (28/11/2026)
+- Chính sách quyền riêng tư: https://jookata.github.io/thiep-dong/privacy/ — Điều khoản: https://jookata.github.io/thiep-dong/terms/
+- AdMob: App ID ~2040852625, banner /1925623352, App Open /8926145972 (chỉ bản release; bản debug tự dùng ID thử của Google).
+- Data safety: có dùng Advertising ID (quảng cáo). Ads: "Có quảng cáo". Cần tạo form đồng ý EU (UMP) trong AdMob > Privacy & messaging trước khi lên Play.

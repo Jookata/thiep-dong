@@ -25,6 +25,22 @@
     <string name="tpl_newyear_desc">Toque no relógio à meia-noite: fogos de artifício e votos de Ano Novo.</string>
     <string name="tpl_korea_title">Natal nevado na Coreia</string>
     <string name="tpl_korea_desc">Chame o menino, a menina e o cachorrinho para um pátio coreano coberto de neve.</string>
+    <string name="tpl_bocau_title">Pomba mensageira</string>
+    <string name="tpl_bocau_desc">Uma pomba traz seu cartão: abra o presente e ouça os votos de Ano Novo.</string>
+    <string name="tpl_phongbi_title">Envelope em flor</string>
+    <string name="tpl_phongbi_desc">Abra o envelope: o cartão sobe e as flores desabrocham com os votos.</string>
+    <string name="tpl_bocausn_title">Pomba de aniversário</string>
+    <string name="tpl_bocausn_desc">Uma pomba traz um envelope: abra o cartão, toque na vela, o confete explode e flores emolduram os votos.</string>
+    <string name="tpl_tranhve_title">Quadro de Ano Novo</string>
+    <string name="tpl_tranhve_desc">Pinte com o dedo na tela em branco: surge um quadro que voa com confete e seus votos de Ano Novo.</string>
+    <string name="tpl_tranhnoel_title">Quadro de Natal</string>
+    <string name="tpl_tranhnoel_desc">Pinte com o dedo na tela em branco: surge um quadro natalino que voa com confete e seus votos de Natal.</string>
+    <string name="tpl_voithai_title">Elefante tailandês de Ano Novo</string>
+    <string name="tpl_voithai_desc">Um elefante tailandês corre com seu cartão: abra-o e os fogos de artifício florescem sobre o rio com seus votos.</string>
+    <string name="tpl_tetviet_title">Cartão do Tết vietnamita</string>
+    <string name="tpl_tetviet_desc">Capa vermelha e dourada com o nome do destinatário, a página vira e os fogos de artifício explodem sob os votos.</string>
+    <string name="tpl_bongbay_title">Balões de aniversário</string>
+    <string name="tpl_bongbay_desc">Abra o cartão: confete, balões coloridos que sobem e flores que desabrocham com os votos.</string>
     <string name="btn_use">Usar este cartão</string>
     <string name="create_title">Criar seu cartão</string>
     <string name="hint_to">Nome do destinatário</string>
@@ -36,4 +52,12 @@
     <string name="btn_copy">Copiar link</string>
     <string name="copied">Link copiado</string>
     <string name="share_chooser">Enviar cartão por</string>
+    <string name="btn_menu">Escolher outro cartão</string>
+    <string name="terms_title">Termos e privacidade</string>
+    <string name="terms_msg">Leia os Termos de Uso e a Política de Privacidade do WinkCard. O app exibe anúncios do Google AdMob. Se você estiver no Espaço Econômico Europeu (EEE), no Reino Unido ou na Suíça, será perguntado sobre suas escolhas de anúncios conforme as regras da UE.</string>
+    <string name="terms_link_terms">Termos de Uso</string>
+    <string name="terms_link_privacy">Política de Privacidade</string>
+    <string name="terms_accept">Concordar e continuar</string>
+    <string name="terms_exit">Sair</string>
+    <string name="privacy_options">Opções de anúncios e privacidade</string>
 </resources>

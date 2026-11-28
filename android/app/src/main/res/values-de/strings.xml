@@ -25,6 +25,22 @@
     <string name="tpl_newyear_desc">Tippe um Mitternacht auf die Uhr: Feuerwerk und Neujahrswünsche erscheinen.</string>
     <string name="tpl_korea_title">Weihnachten in Korea</string>
     <string name="tpl_korea_desc">Rufe Junge, Mädchen und Welpen in einen verschneiten koreanischen Hof.</string>
+    <string name="tpl_bocau_title">Taubenpost</string>
+    <string name="tpl_bocau_desc">Eine Taube bringt deine Karte: öffne das Geschenk und höre die Neujahrswünsche.</string>
+    <string name="tpl_phongbi_title">Blühender Umschlag</string>
+    <string name="tpl_phongbi_desc">Öffne den Umschlag: die Karte gleitet hoch und Blumen erblühen mit deinen Wünschen.</string>
+    <string name="tpl_bocausn_title">Geburtstagstaube</string>
+    <string name="tpl_bocausn_desc">Eine Taube bringt einen Umschlag: öffne die Karte, tippe auf die Kerze, Konfetti knallt und Blumen umrahmen deine Wünsche.</string>
+    <string name="tpl_tranhve_title">Neujahrsgemälde</string>
+    <string name="tpl_tranhve_desc">Male mit dem Finger auf die Leinwand: ein Gemälde erscheint, fliegt mit Konfetti heraus und bringt deine Neujahrswünsche.</string>
+    <string name="tpl_tranhnoel_title">Weihnachtsgemälde</string>
+    <string name="tpl_tranhnoel_desc">Male mit dem Finger auf die Leinwand: ein Weihnachtsbild erscheint, fliegt mit Konfetti heraus und bringt deine Weihnachtswünsche.</string>
+    <string name="tpl_voithai_title">Thai-Elefant zum Neujahr</string>
+    <string name="tpl_voithai_desc">Ein thailändischer Elefant läuft mit deiner Karte: öffne sie und Feuerwerk erblüht über dem Fluss mit deinen Wünschen.</string>
+    <string name="tpl_tetviet_title">Vietnamesische Tết-Karte</string>
+    <string name="tpl_tetviet_desc">Rot-goldener Umschlag mit dem Namen des Empfängers, Seite umblättern, dann Feuerwerk unter den Tết-Wünschen.</string>
+    <string name="tpl_bongbay_title">Geburtstagsballons</string>
+    <string name="tpl_bongbay_desc">Öffne die Karte: Konfetti, bunte Luftballons steigen auf und Blumen erblühen mit deinen Wünschen.</string>
     <string name="btn_use">Diese Karte verwenden</string>
     <string name="create_title">Karte erstellen</string>
     <string name="hint_to">Name des Empfängers</string>
@@ -36,4 +52,12 @@
     <string name="btn_copy">Link kopieren</string>
     <string name="copied">Link kopiert</string>
     <string name="share_chooser">Karte senden über</string>
+    <string name="btn_menu">Andere Karte wählen</string>
+    <string name="terms_title">Nutzungsbedingungen und Datenschutz</string>
+    <string name="terms_msg">Bitte lies die Nutzungsbedingungen und die Datenschutzerklärung von WinkCard. Die App zeigt Google-AdMob-Werbung. Wenn du dich im Europäischen Wirtschaftsraum (EWR), im Vereinigten Königreich oder in der Schweiz befindest, wirst du nach EU-Vorgaben nach deinen Werbeeinstellungen gefragt.</string>
+    <string name="terms_link_terms">Nutzungsbedingungen</string>
+    <string name="terms_link_privacy">Datenschutzerklärung</string>
+    <string name="terms_accept">Zustimmen und weiter</string>
+    <string name="terms_exit">Beenden</string>
+    <string name="privacy_options">Werbe- und Datenschutzoptionen</string>
 </resources>

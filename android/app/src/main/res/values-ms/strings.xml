@@ -25,6 +25,22 @@
     <string name="tpl_newyear_desc">Sentuh jam pada tengah malam: bunga api meletup dan ucapan Tahun Baru muncul.</string>
     <string name="tpl_korea_title">Krismas Salji Korea</string>
     <string name="tpl_korea_desc">Panggil budak lelaki, budak perempuan dan anak anjing ke halaman Korea yang bersalji.</string>
+    <string name="tpl_bocau_title">Merpati Pembawa Kad</string>
+    <string name="tpl_bocau_desc">Seekor merpati membawa kad anda: buka kotak hadiah untuk mendengar ucapan Tahun Baru.</string>
+    <string name="tpl_phongbi_title">Sampul Bunga Mekar</string>
+    <string name="tpl_phongbi_desc">Buka sampul: kad naik perlahan dan bunga mekar bersama ucapan hari lahir.</string>
+    <string name="tpl_bocausn_title">Merpati Hari Lahir</string>
+    <string name="tpl_bocausn_desc">Merpati membawa sampul: buka kad, ketik lilin, konfeti meletup dan bunga mengelilingi ucapan.</string>
+    <string name="tpl_tranhve_title">Lukisan Tahun Baru</string>
+    <string name="tpl_tranhve_desc">Lukis dengan jari di atas kanvas putih: lukisan muncul, terbang keluar bersama konfeti dan ucapan Tahun Baru.</string>
+    <string name="tpl_tranhnoel_title">Lukisan Krismas</string>
+    <string name="tpl_tranhnoel_desc">Lukis dengan jari di atas kanvas putih: lukisan Krismas muncul, terbang keluar bersama konfeti dan ucapan Krismas.</string>
+    <string name="tpl_voithai_title">Gajah Thai Tahun Baru</string>
+    <string name="tpl_voithai_desc">Gajah Thai berlari membawa kad anda: buka kad dan bunga api mekar di atas sungai bersama ucapan Tahun Baru.</string>
+    <string name="tpl_tetviet_title">Kad Tết Vietnam</string>
+    <string name="tpl_tetviet_desc">Muka depan merah emas dengan nama penerima, selselak halaman, kemudian bunga api mekar di bawah ucapan Tết.</string>
+    <string name="tpl_bongbay_title">Belon Hari Lahir</string>
+    <string name="tpl_bongbay_desc">Buka kad: confetti meletup, belon berwarna-warni terapung naik dan bunga mekar dengan ucapan hari lahir.</string>
     <string name="btn_use">Guna kad ini</string>
     <string name="create_title">Cipta kad anda</string>
     <string name="hint_to">Nama penerima</string>
@@ -36,4 +52,12 @@
     <string name="btn_copy">Salin pautan</string>
     <string name="copied">Pautan disalin</string>
     <string name="share_chooser">Hantar kad melalui</string>
+    <string name="btn_menu">Pilih kad lain</string>
+    <string name="terms_title">Terma dan privasi</string>
+    <string name="terms_msg">Sila baca Terma Penggunaan dan Dasar Privasi WinkCard. Aplikasi ini memaparkan iklan Google AdMob. Jika anda berada di Kawasan Ekonomi Eropah (EEA), UK atau Switzerland, anda akan ditanya pilihan iklan mengikut peraturan EU.</string>
+    <string name="terms_link_terms">Terma Penggunaan</string>
+    <string name="terms_link_privacy">Dasar Privasi</string>
+    <string name="terms_accept">Setuju dan teruskan</string>
+    <string name="terms_exit">Keluar</string>
+    <string name="privacy_options">Pilihan iklan dan privasi</string>
 </resources>

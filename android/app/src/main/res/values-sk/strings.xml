@@ -25,6 +25,22 @@
     <string name="tpl_newyear_desc">Dotkni sa hodín o polnoci: objavia sa ohňostroj a novoročné priania.</string>
     <string name="tpl_korea_title">Snežné Vianoce v Kórei</string>
     <string name="tpl_korea_desc">Zavolaj chlapca, dievčatko a šteniatko na zasnežený kórejský dvor.</string>
+    <string name="tpl_bocau_title">Poštový holub</string>
+    <string name="tpl_bocau_desc">Holubica prinesie pohľadnicu: otvor darček a vypočuj si novoročné priania.</string>
+    <string name="tpl_phongbi_title">Obálka plná kvetov</string>
+    <string name="tpl_phongbi_desc">Otvor obálku: pohľadnica sa vysunie a kvety rozkvitnú spolu s prianiami.</string>
+    <string name="tpl_bocausn_title">Narodeninový holub</string>
+    <string name="tpl_bocausn_desc">Holubica prinesie obálku: otvor pohľadnicu, dotkni sa sviečky, vybuchne konfety a kvety zarámujú priania.</string>
+    <string name="tpl_tranhve_title">Novoročný obraz</string>
+    <string name="tpl_tranhve_desc">Maľuj prstom na biele plátno: objaví sa obraz, vyletí s konfetami a novoročnými prianiami.</string>
+    <string name="tpl_tranhnoel_title">Vianočný obraz</string>
+    <string name="tpl_tranhnoel_desc">Maľuj prstom na biele plátno: objaví sa vianočný obraz, vyletí s konfetami a vianočnými prianiami.</string>
+    <string name="tpl_voithai_title">Thajský slon na Nový rok</string>
+    <string name="tpl_voithai_desc">Thajský slon beží s pohľadnicou: otvor ju a nad riekou rozkvitne ohňostroj s novoročnými prianiami.</string>
+    <string name="tpl_tetviet_title">Vietnamská pohľadnica Tết</string>
+    <string name="tpl_tetviet_desc">Červeno-zlatá obálka s menom adresáta, otočenie strany a potom ohňostroj pod prianiami.</string>
+    <string name="tpl_bongbay_title">Narodeninové balóny</string>
+    <string name="tpl_bongbay_desc">Otvor pohľadnicu: konfety, farebné balóny stúpajú a kvety rozkvitnú spolu s prianiami.</string>
     <string name="btn_use">Použiť túto pohľadnicu</string>
     <string name="create_title">Vytvorte pohľadnicu</string>
     <string name="hint_to">Meno príjemcu</string>
@@ -36,4 +52,12 @@
     <string name="btn_copy">Kopírovať odkaz</string>
     <string name="copied">Odkaz skopírovaný</string>
     <string name="share_chooser">Odoslať pohľadnicu cez</string>
+    <string name="btn_menu">Vybrať inú pohľadnicu</string>
+    <string name="terms_title">Podmienky a súkromie</string>
+    <string name="terms_msg">Prečítaj si Podmienky používania a Zásady ochrany osobných údajov WinkCard. Aplikácia zobrazuje reklamy Google AdMob. Ak sa nachádzaš v Európskom hospodárskom priestore (EHP), vo Veľkej Británii alebo vo Švajčiarsku, opýtame sa ťa na voľby reklám podľa pravidiel EÚ.</string>
+    <string name="terms_link_terms">Podmienky používania</string>
+    <string name="terms_link_privacy">Zásady ochrany osobných údajov</string>
+    <string name="terms_accept">Súhlasím a pokračovať</string>
+    <string name="terms_exit">Ukončiť</string>
+    <string name="privacy_options">Možnosti reklám a súkromia</string>
 </resources>

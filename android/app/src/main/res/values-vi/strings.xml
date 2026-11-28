@@ -25,6 +25,22 @@
     <string name="tpl_newyear_desc">Chạm vào đồng hồ điểm 12 giờ, pháo hoa bắn lên và lời chúc năm mới hiện ra.</string>
     <string name="tpl_korea_title">Giáng sinh Hàn Quốc</string>
     <string name="tpl_korea_desc">Gọi bé trai, bé gái và chú cún ra sân tuyết Hàn Quốc, tuyết rơi cùng lời chúc.</string>
+    <string name="tpl_bocau_title">Bồ câu đưa thư</string>
+    <string name="tpl_bocau_desc">Chú chim bồ câu ngậm thiệp bay đến, thả thiệp xuống, mở hộp quà để nghe lời chúc năm mới.</string>
+    <string name="tpl_phongbi_title">Phong bì hoa nở</string>
+    <string name="tpl_phongbi_desc">Mở phong bì, tấm thiệp trượt lên và những bông hoa nở rộ cùng lời chúc sinh nhật.</string>
+    <string name="tpl_bocausn_title">Bồ câu mừng sinh nhật</string>
+    <string name="tpl_bocausn_desc">Bồ câu ngậm phong bì bay đến, mở thiệp, chạm ngọn nến để pháo giấy nổ rồi hoa nở quanh lời chúc.</string>
+    <string name="tpl_tranhve_title">Vẽ tranh chúc Tết</string>
+    <string name="tpl_tranhve_desc">Dùng ngón tay vẽ lên bảng trắng, bức tranh hiện ra rồi bay ra cùng pháo giấy và lời chúc năm mới.</string>
+    <string name="tpl_tranhnoel_title">Vẽ tranh chúc Giáng sinh</string>
+    <string name="tpl_tranhnoel_desc">Dùng ngón tay vẽ lên bảng trắng, bức tranh Noel hiện ra rồi bay ra cùng pháo giấy và lời chúc Giáng sinh.</string>
+    <string name="tpl_voithai_title">Voi Thái chúc năm mới</string>
+    <string name="tpl_voithai_desc">Chú voi Thái kéo tấm thiệp chạy qua lại, chạm để mở thiệp, rồi pháo hoa nở trên sông cùng lời chúc năm mới.</string>
+    <string name="tpl_tetviet_title">Thiệp Tết Việt Nam</string>
+    <string name="tpl_tetviet_desc">Bìa đỏ viền vàng gửi đến tên người nhận, lật sang trang trong, rồi pháo hoa nở dưới lời chúc Tết.</string>
+    <string name="tpl_bongbay_title">Bóng bay sinh nhật</string>
+    <string name="tpl_bongbay_desc">Mở thiệp trên nền hoa ly, pháo giấy nổ, bóng bay nhiều màu bay lên cùng hoa nở và lời chúc sinh nhật.</string>
     <string name="btn_use">Dùng mẫu này</string>
     <string name="create_title">Tạo thiệp</string>
     <string name="hint_to">Tên người nhận</string>
@@ -36,4 +52,12 @@
     <string name="btn_copy">Sao chép link</string>
     <string name="copied">Đã sao chép link</string>
     <string name="share_chooser">Gửi thiệp qua</string>
+    <string name="btn_menu">Chọn mẫu thiệp khác</string>
+    <string name="terms_title">Điều khoản và quyền riêng tư</string>
+    <string name="terms_msg">Vui lòng đọc Điều khoản sử dụng và Chính sách quyền riêng tư của WinkCard. Ứng dụng hiển thị quảng cáo của Google AdMob. Nếu bạn ở Khu vực kinh tế châu Âu (EEA), Anh hoặc Thụy Sĩ, bạn sẽ được hỏi lựa chọn về quảng cáo theo quy định của EU.</string>
+    <string name="terms_link_terms">Điều khoản sử dụng</string>
+    <string name="terms_link_privacy">Chính sách quyền riêng tư</string>
+    <string name="terms_accept">Đồng ý và tiếp tục</string>
+    <string name="terms_exit">Thoát</string>
+    <string name="privacy_options">Tùy chọn quảng cáo và quyền riêng tư</string>
 </resources>

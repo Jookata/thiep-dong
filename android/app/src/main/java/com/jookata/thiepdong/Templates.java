@@ -37,7 +37,15 @@ final class Templates {
             new Template("korea", "korea", "xmas", R.string.tpl_korea_title, R.string.tpl_korea_desc, R.drawable.cover_korea),
             new Template("birthday", "birthday", "birthday", R.string.tpl_birthday_title, R.string.tpl_birthday_desc, R.drawable.cover_birthday),
             new Template("nen", "nen", "birthday", R.string.tpl_nen_title, R.string.tpl_nen_desc, R.drawable.cover_nen),
-            new Template("newyear", "newyear", "newyear", R.string.tpl_newyear_title, R.string.tpl_newyear_desc, R.drawable.cover_newyear)
+            new Template("newyear", "newyear", "newyear", R.string.tpl_newyear_title, R.string.tpl_newyear_desc, R.drawable.cover_newyear),
+            new Template("bocau", "bocau", "newyear", R.string.tpl_bocau_title, R.string.tpl_bocau_desc, R.drawable.cover_bocau),
+            new Template("phongbi", "phongbi", "birthday", R.string.tpl_phongbi_title, R.string.tpl_phongbi_desc, R.drawable.cover_phongbi),
+            new Template("bocausn", "bocausn", "birthday", R.string.tpl_bocausn_title, R.string.tpl_bocausn_desc, R.drawable.cover_bocausn),
+            new Template("tranhve", "tranhve", "newyear", R.string.tpl_tranhve_title, R.string.tpl_tranhve_desc, R.drawable.cover_tranhve),
+            new Template("tranhnoel", "tranhnoel", "xmas", R.string.tpl_tranhnoel_title, R.string.tpl_tranhnoel_desc, R.drawable.cover_tranhnoel),
+            new Template("voithai", "voithai", "newyear", R.string.tpl_voithai_title, R.string.tpl_voithai_desc, R.drawable.cover_voithai),
+            new Template("tetviet", "tetviet", "newyear", R.string.tpl_tetviet_title, R.string.tpl_tetviet_desc, R.drawable.cover_tetviet),
+            new Template("bongbay", "bongbay", "birthday", R.string.tpl_bongbay_title, R.string.tpl_bongbay_desc, R.drawable.cover_bongbay)
             // END-GEN
     ));
 
