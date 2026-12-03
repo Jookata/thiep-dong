@@ -3,6 +3,7 @@ package com.jookata.thiepdong;
 import android.annotation.SuppressLint;
 import android.graphics.Color;
 import android.os.Bundle;
+import androidx.activity.EdgeToEdge;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
@@ -31,6 +32,7 @@ public class PreviewActivity extends AppCompatActivity {
             return;
         }
 
+        EdgeToEdge.enable(this);
         setContentView(R.layout.activity_preview);
         SystemBars.pad(findViewById(R.id.root));
 

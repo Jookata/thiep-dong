@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ID AdMob (admob_app_id, admob_banner_id, admob_appopen_id) được khai báo trong app/build.gradle:
+         debug = ID thử của Google, release = ID thật. Không khai báo trùng ở đây. -->
+</resources>

@@ -11,4 +11,5 @@ captures/
 *.jks
 *.keystore
 keystore.properties
+*.zip
 __pycache__/

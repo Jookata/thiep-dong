@@ -4,6 +4,7 @@ import android.content.ClipData;
 import android.content.ClipboardManager;
 import android.content.Intent;
 import android.os.Bundle;
+import androidx.activity.EdgeToEdge;
 import android.widget.ArrayAdapter;
 import android.widget.EditText;
 import android.widget.Spinner;
@@ -36,6 +37,7 @@ public class CreateActivity extends AppCompatActivity {
             return;
         }
 
+        EdgeToEdge.enable(this);
         setContentView(R.layout.activity_create);
         SystemBars.pad(findViewById(R.id.root));
 

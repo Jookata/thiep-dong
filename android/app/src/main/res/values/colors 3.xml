@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_red">#C0392B</color>
+    <color name="brand_red_dark">#962D22</color>
+    <color name="ic_launcher_background">#2A0A5E</color>
+    <color name="splash_top">#1E0650</color>
+    <color name="splash_mid">#4A0F93</color>
+    <color name="splash_bottom">#8A1AA8</color>
+    <color name="splash_gold">#FFD86B</color>
+</resources>
